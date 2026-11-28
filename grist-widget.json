@@ -1,7 +1,7 @@
 {
   "name": "Gantt",
   "widgetId": "@arthurblanchon/gantt-widget",
-  "url": "https://arthurblanchon.github.io/gantt-widget/v0.2.0/",
+  "url": "https://arthurblanchon.github.io/gantt-widget/v0.2.1/",
   "published": true,
   "accessLevel": "full",
   "columns": [
@@ -42,15 +42,15 @@
       "url": "https://github.com/ArthurBlanchon"
     }
   ],
-  "lastUpdatedAt": "2026-11-12T16:40:50.032Z",
+  "lastUpdatedAt": "2026-11-28T15:47:20.923Z",
   "gristWidgetSdk": {
     "schema": 1,
     "channel": "release",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "repository": "https://github.com/ArthurBlanchon/gantt-widget",
     "license": "MIT",
-    "sdk": "0.4.0",
-    "createGristWidget": "0.4.0",
-    "demo": "https://arthurblanchon.github.io/gantt-widget/v0.2.0/demo/"
+    "sdk": "0.8.0",
+    "createGristWidget": "0.8.0",
+    "demo": "https://arthurblanchon.github.io/gantt-widget/v0.2.1/demo/"
   }
 }
