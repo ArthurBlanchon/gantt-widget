@@ -42,11 +42,11 @@
       "url": "https://github.com/ArthurBlanchon"
     }
   ],
-  "lastUpdatedAt": "2026-11-27T22:00:33.234Z",
+  "lastUpdatedAt": "2026-11-28T15:45:45.001Z",
   "gristWidgetSdk": {
     "schema": 1,
     "channel": "dev",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "repository": "https://github.com/ArthurBlanchon/gantt-widget",
     "license": "MIT",
     "sdk": "0.8.0",
