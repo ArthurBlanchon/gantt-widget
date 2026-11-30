@@ -270,7 +270,7 @@ function App() {
   }
 
   return (
-    <div className="flex h-svh min-h-80 flex-col">
+    <div className="flex h-svh flex-col">
       <header className="border-border flex shrink-0 items-center justify-between gap-4 border-b px-4 py-2 text-sm">
         <div>
           <h1 className="font-medium">Gantt</h1>
